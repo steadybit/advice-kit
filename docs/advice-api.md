@@ -64,7 +64,7 @@ index endpoint.
 {
   "id": "com.steadybit.extension_aws.advice.aws-single-zone",
   "version": "1.0.0",
-  "label": "AWS Single Zone",
+  "label": "AWS single zone",
   "icon": "data:image/svg+xml;utf8,<svg ...>",
   "assessmentQueryApplicable": "target.type = com.steadybit.extension_kubernetes.kubernetes-deployment",
   "tags": [
@@ -76,7 +76,7 @@ index endpoint.
       "description": {
         "summary": "When availability zone ${target.attr('aws.zone')} is failing, your service ${target.attr('k8s.pod.name')} is not available.",
         "motivation": "It is recommended to always split its components into different zones so that in case of a failure of one.",
-        "instruction": "Specify the upper limit to be used by defining the   limits   property in your kubernetes manifest: ```...```"
+        "instruction": "Specify the upper limit to be used by defining the   limits   property in your Kubernetes manifest: ```...```"
       }
     },
     "validationNeeded": {
@@ -86,12 +86,12 @@ index endpoint.
       "validation": [
         {
           "id": "com.steadybit.extension_aws.advice.aws-single-zone.1",
-          "name": "AWS Single Zone Template",
+          "name": "AWS single zone template",
           "type": "experiment",
           "description": "...",
           "forEachAttribute": "k8s.dependencies",
           "experiment": {
-            "name": "${target.attr('k8s.cluster-name')}/${target.attr('k8s.deployment')} faultless redundancy during single pod failure for ${each.value}",
+            "name": "${target.attr('k8s.cluster-name')}/${target.attr('k8s.deployment')} faultless redundancy during single Pod failure for ${each.value}",
             "hypothesis": "When a single pod fails of all requests to an endpoint are successful",
             "lanes": {
               "steps": [
@@ -201,7 +201,7 @@ The following JSON snippet illustrates how to set up a dynamic validation:
   "validation": [
     {
       "id": "your.advice.validation.id",
-      "name": "Dynamic Dependency Validation",
+      "name": "Dynamic dependency validation",
       "type": "experiment",
       "forEachAttribute": "my.target.downstream.web.dependencies",
       "experiment": {
