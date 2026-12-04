@@ -92,7 +92,7 @@ index endpoint.
           "forEachAttribute": "k8s.dependencies",
           "experiment": {
             "name": "${target.attr('k8s.cluster-name')}/${target.attr('k8s.deployment')} faultless redundancy during single Pod failure for ${each.value}",
-            "hypothesis": "When a single pod fails of all requests to an endpoint are successful",
+            "hypothesis": "When a single Pod fails of all requests to an endpoint are successful",
             "lanes": {
               "steps": [
                 {
